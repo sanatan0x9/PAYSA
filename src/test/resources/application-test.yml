@@ -1,0 +1,6 @@
+spring:
+  flyway:
+    enabled: false
+paysa:
+  rate-limit:
+    enabled: false
